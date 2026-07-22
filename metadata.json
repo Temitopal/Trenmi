@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Trenmi",
+  "description": "Trenmi is an AI-powered content intelligence platform that helps content creators, SMEs, and agencies discover viral trends, generate ideas, create platform-specific captions, and repurpose content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes spin-reverse {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg); }
+  }
+
+  @keyframes float-gentle-1 {
+    0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); opacity: 0.95; }
+    50% { transform: translateY(-12px) rotate(2deg) scale(1.02); opacity: 1; }
+  }
+
+  @keyframes float-gentle-2 {
+    0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); opacity: 0.9; }
+    50% { transform: translateY(14px) rotate(-2.5deg) scale(0.98); opacity: 1; }
+  }
+
+  @keyframes float-gentle-3 {
+    0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); opacity: 0.95; }
+    50% { transform: translateY(-10px) rotate(-1.5deg) scale(1.03); opacity: 0.85; }
+  }
+
+  @keyframes pulse-hologram {
+    0%, 100% { opacity: 0.5; filter: drop-shadow(0 0 15px rgba(99, 102, 241, 0.4)); }
+    50% { opacity: 0.95; filter: drop-shadow(0 0 35px rgba(34, 211, 238, 0.8)); }
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 22s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spin-reverse 28s linear infinite;
+}
+
+.animate-float-1 {
+  animation: float-gentle-1 4.8s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: float-gentle-2 5.6s ease-in-out infinite;
+}
+
+.animate-float-3 {
+  animation: float-gentle-3 6.4s ease-in-out infinite 1s;
+}
+
+.animate-pulse-hologram {
+  animation: pulse-hologram 4s ease-in-out infinite;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow,
+  .animate-spin-reverse,
+  .animate-float-1,
+  .animate-float-2,
+  .animate-float-3,
+  .animate-pulse-hologram {
+    animation: none !important;
+  }
+}
